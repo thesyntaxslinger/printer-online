@@ -10,6 +10,6 @@ The reasoning behind it is that it avoids retry issues with a Windows OS and the
 
 ## How to use
 
-Just put this script somewhere then make a shortcut (.lnk) file to it somewhere.
+Just put this script somewhere then make a shortcut `.lnk` file to it somewhere.
 
 You can even put it on the users task bar and then they can easily press it when they need to print something.
